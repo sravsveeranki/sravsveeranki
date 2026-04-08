@@ -132,6 +132,12 @@ The completed application delivered a robust and intuitive mobile experience, co
 **Accenture** (Sep 2021 - Nov 2023)
 
 
+- Built modular RESTful API components using Java, Python, and SQL, applying OOP principles in hands-on training projects.
+  
+- Participated in Agile practices including stand-ups, sprint planning, and code reviews, gaining foundational enterprise development experience.
+  
+- Assisted with ServiceNow incident resolution and production support workflows.
+
 
 ### Associate Software Engineer  
 **Accenture** (Nov 2021 - Sep 2023)
