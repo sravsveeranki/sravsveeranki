@@ -128,6 +128,11 @@ The completed application delivered a robust and intuitive mobile experience, co
 
 ## 🏢 Professional Experience  
 
+### Software Engineer Trainee
+**Accenture** (Sep 2021 - Nov 2023)
+
+
+
 ### Associate Software Engineer  
 **Accenture** (Nov 2021 - Sep 2023)
 
@@ -152,8 +157,8 @@ The completed application delivered a robust and intuitive mobile experience, co
 
 - Participated in responsive design testing, cross-browser compatibility checks, and accessibility compliance validation (WCAG guidelines) to ensure a seamless user experience across platforms.
 
-### QA Automation Engineer  
-**Verizon** (Apr 2025 - Present)
+### Software Engineer  
+**BNS International Inc** (Apr 2025 - Present)
 
 - Designed and developed end-to-end automation frameworks for web and API testing using Selenium, Python, and Java.
 
