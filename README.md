@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Sai Sravani Veeranki</h1>
 
 <h3 align="center">
-Software Engineer | AI/ML | Python Developer | IEEE Published Author
+Software Engineer | AI/ML | Python Developer 
 </h3>
 
 <p align="center">
@@ -133,7 +133,7 @@ Research focused on applying machine learning techniques to flight delay predict
 
 ## 🚀 Featured Projects
 
-### ✈️ Air Traffic Prediction and Control
+### ✈️ Flight Delay Prediction using Machine Learning Techniques
 
 An AI/ML-based solution designed to analyze aviation datasets and improve air traffic prediction through data-driven approaches.
 
