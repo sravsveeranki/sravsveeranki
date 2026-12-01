@@ -9,9 +9,6 @@ Software Engineer | AI/ML | Python Developer
   <a href="https://www.linkedin.com/in/sai-sravani-veeranki-38092022b/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:saisravaniveeranki1@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
   <a href="https://ieeexplore.ieee.org/document/11338135">
     <img src="https://img.shields.io/badge/IEEE-Publication-00629B?style=for-the-badge&logo=ieee&logoColor=white"/>
   </a>
