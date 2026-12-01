@@ -1,196 +1,217 @@
 
-# 👩‍💻 Sai Sravani Veeranki  
+<h1 align="center">Hi 👋, I'm Sai Sravani Veeranki</h1>
 
-📧 veerankisaisravaniusa@gmail.com  
+<h3 align="center">
+Software Engineer | AI/ML | Python Developer | IEEE Published Author
+</h3>
 
----
-
-## About Me  
-Resourceful and driven Software Engineer with a strong academic and professional background in software development, testing, and system design. Recently completed Master's in Computer Science, which enriched my understanding of advanced computing concepts, problem-solving techniques, and the practical implementation of emerging technologies. Combined with prior hands-on experience, this has allowed me to bridge the gap between theory and application in real-world software projects.
-
-Throughout my career, I have contributed to the development and enhancement of web and mobile applications, focusing on functionality, performance, and user experience. I’ve been actively involved in multiple stages of the software development lifecycle, including requirements gathering, test planning, quality assurance, deployment support, and production maintenance. My work has emphasized improving software reliability and efficiency through structured testing practices and clear documentation, while also contributing to frontend and backend development tasks as needed.
-
-With a strong aptitude for learning and the ability to adapt quickly to new environments and technologies, I am committed to continuous professional development. I enjoy working in collaborative, cross-functional teams and thrive in dynamic settings where innovation and user-focused design are key. My passion lies in solving complex problems with elegant, efficient solutions that meet both technical and business needs.
-
-I am eager to contribute to impactful software initiatives, apply my skills to challenging projects, and grow as part of a forward-thinking team.🚀
-
-![About Me GIF](https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif)  
-
----
-
-## 💻 Technical Skills  
-
-| **Category**          | **Technologies**                     |
-|------------------------|--------------------------------------|
-| **Programming**        | C, C++, Java, SQL, Python           |
-| **AI/ML Tools**        | scikit-learn, pandas, NumPy         |
-| **Web Development**    | HTML, CSS, JavaScript, Flask/Django |
-| **Testing Frameworks** | Selenium, MTM, Microsoft Azure      |
+<p align="center">
+  <a href="https://www.linkedin.com/in/sai-sravani-veeranki-38092022b/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:saisravaniveeranki1@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://ieeexplore.ieee.org/document/11338135">
+    <img src="https://img.shields.io/badge/IEEE-Publication-00629B?style=for-the-badge&logo=ieee&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-## 🏆 Certifications  
+## 👩‍💻 About Me
 
-•	AWS Certified Developer – Associate
+I am a Software Engineer with 4+ years of professional experience in Python development, artificial intelligence, machine learning, backend engineering, automation, and data processing.
 
-•	AWS Cloud Technical Essentials
+Currently working at **Meta**, contributing to AI model training and Python-based AI workflows.
 
-•	Advanced SQL 
+I hold a Master's degree in Applied Computer Science from Northwest Missouri State University and have professional experience in developing scalable software applications, REST APIs, data pipelines, and automation solutions.
 
-•	Automation in the AWS Cloud
-
-•	Fundamentals of VueJS
-
-•	Generative AI: Prompt Engineering Basics
-
-•	Google AI Essentials
-
-•	Introduction to Machine Learning on AWS
-
-•	Java (Basic) 
-
-•	JavaScript Deep Dive
-
-•	Mastering Test Management and Tools
-
-•	Microsoft Certified: Azure Fundamentals
-
-•	Microsoft Certified: Power Platform Fundamentals
-
-•	Microsoft Certified: Security, Compliance, and Identity Fundamentals
-
-•	Oracle Cloud Infrastructure Foundations 2021
-
-•	Python (Basic) 
-
-•	SQL for Data Science 
-
-•	Selenium WebDriver with Python 
-
-•	Software Engineer 
- 
-
-![Certifications GIF](https://media.giphy.com/media/26AHONQ79FdWZhAI0/giphy.gif)  
+- 💼 Currently working at **Meta**
+- 🤖 Working on AI training and Python-based workflows
+- 🎓 Master's in Applied Computer Science
+- 📄 IEEE Published Research Author
+- ☁️ AWS Certified Developer – Associate
+- 🌱 Interested in Artificial Intelligence, Machine Learning, Generative AI, and Cloud Computing
+- 📍 Based in the United States
 
 ---
 
-## 🚀 Featured Projects  
+## 🛠️ Technical Skills
 
-### **[Air Traffic Prediction and Control](#)**  
+### Programming Languages
 
-This project addresses the limitations of traditional air traffic control systems by integrating advanced Artificial Intelligence (AI) and Machine Learning (ML) techniques to develop a more accurate, intelligent, and responsive control system. The primary objective was to improve the prediction of air traffic patterns, reduce congestion, and enhance safety through proactive risk assessment.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-The solution involved the application of machine learning algorithms such as random forests, support vector machines (SVM), and deep learning models, trained on extensive historical U.S. International Air Traffic data. Emphasis was placed on surpassing the predictive limitations of legacy statistical models by focusing on model generalizability, accuracy, and robustness in dynamic airspace environments.
+### Artificial Intelligence & Machine Learning
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+### Backend & Web Development
+
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+
+### Cloud & DevOps
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+### Development & Testing Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+
+---
+
+## 💼 Professional Experience
+
+### Software Engineer | Meta
+**August 2026 – Present**
+
+- Contributing to AI model training using Python.
+- Developing Python-based solutions to support AI training workflows.
+- Supporting data processing, validation, and AI development activities.
+
+### Software Engineer | BNS International Inc.
+**April 2025 – July 2026**
+
+- Developed Python automation scripts for backend workflows and data processing.
+- Built REST APIs and JSON-based application integrations.
+- Developed SQL-based data extraction and validation solutions.
+- Maintained CI/CD workflows using Jenkins and GitHub Actions.
+- Collaborated with cross-functional engineering teams.
+
+### Software Engineer | Northwest Missouri State University
+**December 2023 – December 2024**
+
+- Developed Python and SQL solutions for institutional data management.
+- Built backend services supporting data-driven applications.
+- Worked on data processing, reporting, validation, and application testing.
+
+### Associate Software Engineer | Accenture
+**December 2021 – September 2023**
+
+- Developed Python scripts for workflow automation and backend processing.
+- Built SQL queries for data extraction, validation, and reporting.
+- Developed REST API components for enterprise applications.
+- Supported test automation, CI/CD, debugging, and production maintenance.
+
+### Software Engineer Trainee | Accenture
+**November 2021 – December 2021**
+
+- Developed web-based applications and backend integrations.
+- Worked on database design, SQL optimization, and data validation.
+
+---
+
+## 📄 Research Publication
+
+### Flight Delay Prediction using Machine Learning Techniques
+
+**Published in IEEE Xplore**
+
+Research focused on applying machine learning techniques to flight delay prediction and aviation data analysis.
+
+[![IEEE Publication](https://img.shields.io/badge/IEEE-View_Publication-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11338135)
+
+---
+
+## 🚀 Featured Projects
+
+### ✈️ Air Traffic Prediction and Control
+
+An AI/ML-based solution designed to analyze aviation datasets and improve air traffic prediction through data-driven approaches.
 
 **Key Contributions:**
 
-•	Collected, cleaned, and preprocessed aviation datasets using Python libraries including Pandas and NumPy.
+- Built Python data pipelines using Pandas and NumPy.
+- Trained machine learning models using Scikit-learn and TensorFlow.
+- Applied data preprocessing, feature engineering, and model evaluation.
+- Used Jupyter Notebook for data exploration and experimentation.
+- Developed REST APIs to expose prediction services.
 
-•	Built and evaluated multiple classification models, optimizing hyperparameters to achieve over 95% accuracy using metrics such as precision, recall, F1-score, and AUC-ROC.
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, TensorFlow, Jupyter Notebook, REST APIs
 
-•	Compared traditional algorithms like logistic regression and decision trees with AI/ML models to demonstrate measurable improvements in prediction quality.
+### 📱 Exchange Pro – Android Application
 
-•	Designed a web interface using Flask/Django to simulate real-time integration with existing air traffic control systems.
-
-•	Deployed and tested the models using Google Colab, ensuring efficient resource utilization and collaborative experimentation.
-
-•	Focused on risk mitigation by predicting traffic surges and identifying collision-prone patterns, aiming to enhance safety and operational decision-making in aviation.
-
-The final system demonstrated a significant improvement in predictive performance, with practical implications for smarter, AI-assisted traffic management that is scalable, accurate, and responsive to real-time air traffic conditions.
- 
-
-### **[Exchange Pro Android App](#)**  
-
-Exchange Pro is a feature-rich Android application developed to provide a secure, user-friendly digital platform for the exchange of goods and services. The project was conceptualized to address challenges commonly encountered in peer-to-peer marketplaces, such as lack of trust, insecure communication, and payment vulnerabilities.
-
-The app focuses on enabling seamless, secure, and transparent interactions between users, allowing them to list products, place bids, negotiate terms, and finalize transactions—all within a controlled and encrypted ecosystem. Designed with user convenience and security in mind, Exchange Pro integrates core marketplace features with modern mobile development practices.
+A secure Android application designed for peer-to-peer exchange of goods and services.
 
 **Key Contributions:**
 
-•	Designed and implemented user authentication workflows to ensure only verified users could access core features, significantly reducing spam and fraudulent behavior.
+- Developed a mobile marketplace using Java and Kotlin.
+- Implemented JWT-based user authentication.
+- Built real-time product listing and bidding functionality.
+- Developed encrypted in-app communication.
+- Integrated backend services using RESTful APIs.
 
-•	Built a dynamic listing and bidding module that allows users to create detailed listings with images and descriptions, and actively participate in competitive bidding processes.
-
-•	Developed a secure, in-app messaging system to support negotiation and deal-making in real time, with privacy-first architecture to protect user data.
-
-•	Integrated a transaction tracking and invoice management feature to enhance post-sale accountability and user confidence.
-
-•	Implemented secure payment handling, ensuring encrypted, token-based transactions using simulated gateway mechanisms within the development environment.
-
-•	Designed a comprehensive user profile and dashboard module that helps users track activity history, manage listings, view transaction logs, and maintain transparency.
-
-The completed application delivered a robust and intuitive mobile experience, combining functionality with security. Exchange Pro facilitates trust-based digital commerce while offering a scalable architecture that supports growth and future feature expansion such as geolocation, rating systems, and smart contract integration.
-
-
-![Projects GIF](https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif)  
+**Technologies:** Java, Kotlin, Android Studio, REST APIs, JWT
 
 ---
 
-## 🏢 Professional Experience  
+## 🏆 Certifications
 
-### Software Engineer Trainee
-**Accenture** (Sep 2021 - Nov 2023)
-
-
-- Built modular RESTful API components using Java, Python, and SQL, applying OOP principles in hands-on training projects.
-  
-- Participated in Agile practices including stand-ups, sprint planning, and code reviews, gaining foundational enterprise development experience.
-  
-- Assisted with ServiceNow incident resolution and production support workflows.
-
-
-### Associate Software Engineer  
-**Accenture** (Nov 2021 - Sep 2023)
-
-
-- Led the design and execution of automated test frameworks using Selenium WebDriver, integrated with TestNG and Jenkins for continuous testing in CI/CD pipelines.
-
-- Specialized in Microsoft Test Manager (MTM) for managing test cases, planning test cycles, tracking defects, and reporting test execution status across Agile sprints.
-
-- Worked extensively with Microsoft Azure DevOps for version control, build/release automation, and defect management. Configured pipelines to automate test execution and deployment validation.
-
-- Conducted Pre-Deployment (QA environment smoke/sanity testing) and Post-Deployment (production verification testing) procedures to ensure stability and performance of releases across multiple environments.
-
-- Executed User Acceptance Testing (UAT) and Production Acceptance Testing (PAT) alongside stakeholders and end-users to validate business functionality and usability compliance.
-
-- Developed comprehensive end-to-end test strategies, including test plans, risk assessments, regression suites, and performance benchmarks tailored to web applications and backend services.
-
-- Utilized MS SQL Server for backend data validation, test data creation, and complex query execution. Performed root cause analysis by writing and debugging T-SQL queries to identify and resolve data inconsistencies and failures.
-
-- Actively collaborated in bug triaging sessions, ensuring timely resolution of defects with development and product teams. Logged and tracked issues using JIRA and Azure Boards.
-
-- Supported cross-functional teams in the enhancement of web applications by participating in code reviews, sprint planning, and daily stand-ups. Provided quality feedback and suggestions based on test results and user behavior analytics.
-
-- Participated in responsive design testing, cross-browser compatibility checks, and accessibility compliance validation (WCAG guidelines) to ensure a seamless user experience across platforms.
-
-### Software Engineer  
-**BNS International Inc** (Apr 2025 - Present)
-
-- Designed and developed end-to-end automation frameworks for web and API testing using Selenium, Python, and Java.
-
-- Integrated automated test suites into CI/CD pipelines (Jenkins, GitHub Actions), reducing release cycle time by 30%.
-
-- Performed functional, regression, and system testing to validate large-scale enterprise applications.
-
-- Collaborated with developers, product managers, and DevOps teams to ensure high-quality, secure, and scalable software releases.
-
-- Enhanced test coverage by building data-driven and reusable test scripts, reducing manual testing effort significantly.
-
-- Conducted cloud-based testing on AWS and Azure environments, ensuring cross-platform compatibility.
+- AWS Certified Developer – Associate
+- Microsoft Certified: Azure Fundamentals
+- Meta Backend Developer
+- Microsoft Certified: Power Platform Fundamentals
+- Microsoft Certified: Security, Compliance, and Identity Fundamentals
+- Oracle Cloud Infrastructure Foundations
+- Google AI Essentials
+- Generative AI: Prompt Engineering Basics
+- Introduction to Machine Learning on AWS
+- AWS Cloud Technical Essentials
+- Advanced SQL
+- Selenium WebDriver with Python
 
 ---
 
-## 📚 Education  
+## 🎓 Education
 
-- **Master’s in Computer Science**  
-  Northwest Missouri State University | 2023 - 2024 
+**Master of Science in Applied Computer Science**  
+Northwest Missouri State University, USA  
+2023 – 2024
 
-- **B.Tech in Electronics and Communication Engineering**  
-  NRI Institute of Technology, India | 2017 - 2021  
+**Bachelor of Technology in Electronics and Communication Engineering**  
+NRI Institute of Technology, India  
+2017 – 2021
 
 ---
 
-## 🔗 Let's Connect  
+## 🌱 Areas of Interest
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/sai-sravani-veeranki-38092022b/)  
- 
+- Artificial Intelligence and Machine Learning
+- Generative AI and Large Language Models
+- Python Development and Automation
+- Backend Engineering
+- Data Engineering
+- Cloud Computing and DevOps
+- Research and Applied AI
+
+---
+
+## 🤝 Let's Connect
+
+- LinkedIn: [Sai Sravani Veeranki](https://www.linkedin.com/in/sai-sravani-veeranki-38092022b/)
+- Email: [saisravaniveeranki1@gmail.com](mailto:saisravaniveeranki1@gmail.com)
+- Research: [IEEE Xplore Publication](https://ieeexplore.ieee.org/document/11338135)
+
+---
+
+<p align="center">
+  <i>Building intelligent solutions through software engineering, artificial intelligence, and continuous learning.</i>
+</p>
