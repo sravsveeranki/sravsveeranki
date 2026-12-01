@@ -204,7 +204,6 @@ NRI Institute of Technology, India
 ## 🤝 Let's Connect
 
 - LinkedIn: [Sai Sravani Veeranki](https://www.linkedin.com/in/sai-sravani-veeranki-38092022b/)
-- Email: [saisravaniveeranki1@gmail.com](mailto:saisravaniveeranki1@gmail.com)
 - Research: [IEEE Xplore Publication](https://ieeexplore.ieee.org/document/11338135)
 
 ---
